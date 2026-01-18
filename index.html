@@ -1,0 +1,471 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+   <div class="container">
+     <div  class="bg-gradient-to-r from-teal-800 to-amber-800 text-white" style="background-image: url(data:image/jpeg;base64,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)center/cover;">
+      <div class="max-w-7xl mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center gap-2">
+    <div class="flex items-center gap-3">
+      <img src="./assets/logointerior.jpg" alt="logo" class="w-15">
+      <div>
+        <h1 class="text-lg font-bold">Dream Interior Designers</h1>
+        <p class="text-sm text-gray-200">Kerala's Trusted Interior Experts</p>
+      </div>
+    </div>
+    <div class="flex gap-6 text-sm">
+      <span>📞 91**********</span>
+      <span><a href="#">✉ Email Us</a></span>
+    </div>
+  </div>
+     </div>
+   <section id="home" class="sm:inset-0 flex items-center justify-center text-center px-4 py-5 bg-gradient-to-b from-green-600 to-blue-400 md:min-h-[80vh]
+">
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- Content -->
+  <div class="relative text-white max-w-3xl">
+    <img  src="./assets/logointerior.jpg"
+         class="sm:inset-0 mx-auto mt-3 mb-6 rounded-full bg-white p-2" alt="logo">
+
+    <h2 class="sm:text-xl md:text-5xl font-bold leading-tight text-red-300">
+      Top Interior Designing<br>
+     Experts in Kerala
+    </h2>
+
+    <p class="sm:mt-3 mt-6 text-sky-500 text-xl font-semibold">
+      Design beyond walls
+    </p>
+
+    <p class="mt-4 py-4 text-green-200 text-sm md:text-base">
+      Designing spaces that reflect your style and comfort.
+    </p>
+    <a href="#"
+     class="inline-flex items-center justify-center gap-2
+            border border-white 
+            text-red-500 font-semibold sm:py-2
+            px-6 py-4 rounded-lg
+            hover:bg-green-800 hover:text-black
+            transition">
+    📞 Call Now
+  </a>
+  </div>
+  <!-- CTA Buttons -->
+</section>
+<div class="fixed right-4 bottom-24 flex flex-col gap-3 z-50">
+  <a href="#" class="w-12 h-12 rounded-full bg-teal-500 flex items-center justify-center text-white text-xl shadow-lg">💬</a>
+  <a href="#" class="w-12 h-12 rounded-full bg-teal-600 flex items-center justify-center text-white text-xl shadow-lg">📞</a>
+</div>
+<section style="background-image: url(./assets/interior.jpg);" class="bg-cover bg-center py-20 px-4 bg-gray-50">
+
+  <!-- Heading -->
+  <div id="about" class="text-center max-w-3xl mx-auto">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+      Why Choose Our Interior Designers?
+    </h2>
+    <p class="mt-4 text-teal-600 font-bold">
+      Choose us for our thoughtful designs, quality craftsmanship, transparent pricing, on-time delivery, and a hassle-free interior design experience.
+    </p>
+  </div>
+
+  <!-- Cards -->
+  <div class="mt-16 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 ">
+
+    <!-- Card 1 -->
+    <div class="bg-gray-400 p-8 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="w-14 h-14 flex items-center justify-center bg-yellow-600 text-white ;rounded-lg mb-6 text-xl">
+        <i class="fa-solid fa-house-chimney"></i>
+      </div>
+      <h3 class="text-xl text-teal-800 font-semibold mb-3">Thoughtful Design Solutions</h3>
+      <p class="text-green-800">
+        We create interiors that perfectly balance beauty and functionality, tailored to your lifestyle and space requirements.
+      </p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-400 p-8 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="w-14 h-14 flex items-center justify-center bg-yellow-600 text-white rounded-lg mb-6 text-xl">
+        <i class="fa-solid fa-palette"></i>
+      </div>
+      <h3 class="text-xl text-teal-800 font-semibold mb-3">Customized Designs</h3>
+      <p class="text-green-800">
+        Every project is unique. We design interiors that reflect your personality, preferences, and budget.
+      </p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-400 p-8 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="w-14 h-14 flex items-center justify-center bg-yellow-600 text-white rounded-lg mb-6 text-xl">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+      </div>
+      <h3 class="text-xl text-teal-800 font-semibold mb-3">Quality Craftsmanship</h3>
+      <p class="text-green-800">
+       We use premium materials and skilled workmanship to ensure long-lasting durability and flawless finishes.
+      </p>
+    </div>
+    <div class="bg-gray-400 p-8 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="w-14 h-14 flex items-center justify-center bg-yellow-600 text-white rounded-lg mb-6 text-xl">
+        <i class="fa-solid fa-clock"></i>
+      </div>
+      <h3 class="text-xl text-teal-800 font-semibold mb-3">On-Time Project Delivery</h3>
+      <p class="text-green-800">
+        We value your time. Our well-planned process ensures projects are completed on schedule without compromising quality.
+      </p>
+    </div>
+    <div class="bg-gray-400 p-8 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="w-14 h-14 flex items-center justify-center bg-yellow-600 text-white rounded-lg mb-6 text-xl">
+        <i class="fa-solid fa-indian-rupee-sign"></i>
+      </div>
+      <h3 class="text-xl text-teal-800 font-semibold mb-3">Transparent Pricing</h3>
+      <p class="text-green-800">
+        No hidden costs. Clear pricing and detailed estimates help you plan confidently from start to finish.
+      </p>
+    </div>
+    <div class="bg-gray-400 p-8 rounded-xl shadow-md hover:shadow-lg transition">
+      <div class="w-14 h-14 flex items-center justify-center bg-yellow-600 text-white rounded-lg mb-6 text-xl">
+        <i class="fa-solid fa-handshake"></i>
+      </div>
+      <h3 class="text-xl text-teal-800 font-semibold mb-3">Hassle-Free Experience</h3>
+      <p class="text-green-800">
+       From concept to execution, we handle everything smoothly—so you enjoy the transformation stress-free.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+<section id="services" class="py-20 bg-slate-50 bg-gradient-to-r from-gray-800 to-black-800">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+
+    <!-- LEFT: Services Cards -->
+    <div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-8">
+
+      <!-- Card -->
+      <div
+        class="bg-stone-400 p-6 rounded-xl shadow
+               transition-all duration-500
+               hover:-translate-y-2 hover:shadow-xl">
+        <i class="fa-solid fa-house text-teal-800 text-2xl mb-4"></i>
+        <h3 class="font-semibold text-lg mb-2">Residential Interiors</h3>
+        <p class="text-gray-600 text-sm">
+          Thoughtfully designed home interiors that blend comfort, style, and functionality for modern living.
+        </p>
+      </div>
+
+      <div
+        class="bg-stone-400 p-6 rounded-xl shadow
+               transition-all duration-500
+               hover:-translate-y-2 hover:shadow-xl">
+        <i class="fa-solid fa-building text-teal-800 text-2xl mb-4"></i>
+        <h3 class="font-semibold text-lg mb-2">Office Interiors</h3>
+        <p class="text-gray-600 text-sm">
+         Smart, professional office interiors that enhance productivity, collaboration, and brand identity.
+        </p>
+      </div>
+
+      <div
+        class="bg-stone-400 p-6 rounded-xl shadow
+               transition-all duration-500
+               hover:-translate-y-2 hover:shadow-xl">
+        <i class="fa-solid fa-utensils text-teal-800 text-2xl mb-4"></i>
+        <h3 class="font-semibold text-lg mb-2">Modular Kitchens</h3>
+        <p class="text-gray-600 text-sm">
+          Ergonomic modular kitchens with intelligent storage, durable materials, and elegant finishes.
+        </p>
+      </div>
+
+      <div
+        class="bg-stone-400 p-6 rounded-xl shadow
+               transition-all duration-500
+               hover:-translate-y-2 hover:shadow-xl">
+        <i class="fa-solid fa-bed text-teal-800 text-2xl mb-4"></i>
+        <h3 class="font-semibold text-lg mb-2">Bedroom Cupboards</h3>
+        <p class="text-gray-600 text-sm">
+          Custom-designed wardrobes offering maximum storage, seamless organization, and refined aesthetics.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Image / Figure -->
+    <figure
+      class="hidden lg:block
+             transition-all duration-700
+             hover:scale-105">
+      <img
+        src="./assets/myimg.jpg"
+        alt="Interior Design"
+        class="rounded-2xl shadow-xl w-70 ml-30"
+      >
+    </figure>
+
+  </div>
+</section>
+<section class="py-20 bg-lime-50">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900">
+        Signature Interiors
+      </h2>
+      <p class="mt-3 text-gray-600 max-w-2xl mx-auto">
+        Explore spaces crafted with creativity, quality materials, and attention to every detail.
+      </p>
+    </div>
+
+    <!-- Link Buttons -->
+    <div class="flex flex-wrap justify-center gap-4 mb-14">
+      <a href="#all"
+         class="px-6 py-2 rounded-full text-sm font-medium
+                bg-gray-900 text-white
+                transition hover:bg-gray-800">
+        All Projects
+      </a>
+
+      <a href="#liv"
+         class="px-6 py-2 rounded-full text-sm font-medium
+                bg-white text-gray-800 border border-gray-300
+                transition hover:bg-gray-200">
+        Living Rooms
+      </a>
+
+      <a href="#bed"
+         class="px-6 py-2 rounded-full text-sm font-medium
+                bg-white text-gray-800 border border-gray-300
+                transition hover:bg-gray-200">
+        Bedrooms
+      </a>
+
+      <a href="#kit"
+         class="px-6 py-2 rounded-full text-sm font-medium
+                bg-white text-gray-800 border border-gray-300
+                transition hover:bg-gray-200">
+        Kitchens
+      </a>
+
+    </div>
+
+    <!-- Gallery Grid -->
+   
+           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+  <!-- Card -->
+  <div id="liv" class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/minlivroom.jpg"
+      alt="Living Room"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <!-- Overlay -->
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Minimal Living Room
+      </h3>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/modlivroom.jpg"
+      alt="Living Room"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <!-- Overlay -->
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Modern Living Room
+      </h3>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/indlivroom.jpg"
+      alt="Living Room"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <!-- Overlay -->
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Industrial Living Room
+      </h3>
+    </div>
+  </div>
+
+  <!-- Card -->
+  <div id="bed" class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/scand.jpg"
+      alt="Bedroom"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Scandinavian Bedroom
+      </h3>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/contemp.webp"
+      alt="Living Room"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <!-- Overlay -->
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Contemporary Bedroom
+      </h3>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/minimalistbr.jpg"
+      alt="Living Room"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <!-- Overlay -->
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+       Minimalist Bedroom
+      </h3>
+    </div>
+  </div>
+
+  <!-- Card -->
+  <div id="kit" class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/jakitchen.jpg"
+      alt="Kitchen"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Japandi Kitchen
+      </h3>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/minkit.jpeg"
+      alt="Living Room"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <!-- Overlay -->
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Minimal Kitchen
+      </h3>
+    </div>
+  </div>
+  <div class="group relative overflow-hidden rounded-2xl shadow-md">
+    <img
+      src="./assets/traditional kitch types.jpg"
+      alt="Living Room"
+      class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+    >
+
+    <!-- Overlay -->
+    <div
+      class="absolute inset-0 bg-black/60 flex items-center justify-center
+             opacity-0 group-hover:opacity-100
+             transition-opacity duration-500">
+      <h3 class="text-white text-xl font-semibold tracking-wide">
+        Traditional Kitchen
+      </h3>
+    </div>
+  </div>
+
+</div>
+
+
+  </div>
+</section>
+<footer class="bg-gradient-to-r from-gray-900 to-black text-gray-300">
+  <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+
+    <!-- Brand -->
+    <div>
+      <h3 class="text-xxl font-semibold text-white mb-3">
+        Interior Designers
+      </h3>
+      <p class="text-xl leading-relaxed">
+        A reflection of our passion for refined design, premium materials, and timeless elegance.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h4 class="text-white font-semibold mb-3">Quick Links</h4>
+      <ul class="space-y-2 text-xm">
+        <li><a href="#home" class="hover:text-white">Home</a></li>
+        <li><a href="#about" class="hover:text-white">About</a></li>
+        <li><a href="#services" class="hover:text-white">Services</a></li>
+        <li><a href="#contacts" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div id="contacts">
+      <h4 class="text-white font-semibold mb-3">Contact</h4>
+      <p class="text-xl">📞91********** </p>
+      <p class="text-xl">✉ dream....@gmail.com</p>
+      <p class="text-xl">abc Kerala</p>
+    </div>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  
+</footer>
+
+<!-- Font Awesome -->
+
+
+
+
+   </div>
+  </body>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+</html>
